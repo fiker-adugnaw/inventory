@@ -1,0 +1,49 @@
+{
+    "common": {
+        "save": "አስቀምጥ",
+        "cancel": "ሰርዝ",
+        "confirm": "አረጋግጥ",
+        "delete": "አጥፋ",
+        "search": "ፈልግ",
+        "loading": "በመጫን ላይ...",
+        "error": "ስህተት ተከስቷል",
+        "success": "ተሳክቷል",
+        "actions": "ተግባራት"
+    },
+    "dashboard": {
+        "welcome": "እንኳን ደህና መጡ፣ {{name}}",
+        "status": "የመለያ ሁኔታ",
+        "neural_link": "ንቁ ግንኙነት",
+        "pending_approval": "በአስተዳዳሪ ማረጋገጫ ላይ",
+        "active": "ንቁ",
+        "rejected": "ተከልክሏል"
+    },
+    "navigation": {
+        "dashboard": "ዳሽቦርድ",
+        "appointments": "ቀጠሮዎች",
+        "vault": "የሰነድ ማከማቻ",
+        "messages": "መልእክቶች",
+        "directory": "የጠበቃዎች ዝርዝር",
+        "admin": "አስተዳደር",
+        "logout": "ውጣ"
+    },
+    "legal": {
+        "pro_bono": "የነፃ የህግ አገልግሎት",
+        "volunteer": "የህግ ምክር",
+        "specialization": "ሙያ",
+        "experience": "ልምድ",
+        "disclaimer": "ይህ አጠቃላይ የህግ መረጃ ብቻ ነው እንጂ የህግ ምክር አይደለም።"
+    },
+    "messaging": {
+        "hub": "የመልእክት ማዕከል",
+        "placeholder": "መልእክት ይጻፉ...",
+        "typing": "በመጻፍ ላይ...",
+        "no_chat": "ግንኙነት ለመጀመር ሰው ይምረጡ"
+    },
+    "booking": {
+        "title": "ቀጠሮ ይያዙ",
+        "select_slot": "የቀጠሮ ሰዓት ይምረጡ",
+        "confirm_request": "ጥያቄ ይላኩ",
+        "payment_required": "ለፕሪሚየም አገልግሎት ክፍያ ይጠየቃል"
+    }
+}

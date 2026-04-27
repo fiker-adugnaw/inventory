@@ -1,0 +1,10 @@
+
+> legal-assistance-frontend@1.0.0 build
+> react-scripts build
+
+Creating an optimized production build...
+Failed to compile.
+
+Module not found: Error: Can't resolve './Header.css' in 'C:\Users\hp\OneDrive\Desktop\Ai based legal Assistance and Lawyer Directory\ai-legal-assistance-platform\frontend\src\components\layout'
+
+

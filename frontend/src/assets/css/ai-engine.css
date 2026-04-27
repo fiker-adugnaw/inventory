@@ -1,0 +1,160 @@
+/* AI Engine Page Specific Styles */
+
+.ai-engine-page {
+    padding: 20px 0;
+}
+
+.status-banner {
+    background: linear-gradient(135deg, var(--primary-blue), #8B5CF6);
+    color: white;
+    padding: 16px 24px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.status-banner .status-dot {
+    width: 12px;
+    height: 12px;
+    background-color: white;
+}
+
+.status-banner .status-badge {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.ai-engine-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.query-section {
+    margin-bottom: 24px;
+}
+
+.query-input-container {
+    position: relative;
+}
+
+.query-input {
+    width: 100%;
+    padding: 20px;
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    font-size: 16px;
+    font-family: inherit;
+    resize: none;
+    transition: border-color 0.2s;
+}
+
+.query-input:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+}
+
+.btn-send {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-send:hover:not(:disabled) {
+    background-color: var(--primary-dark);
+}
+
+.btn-send:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.jurisdiction-warning {
+    margin-bottom: 24px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.response-section {
+    margin-top: 24px;
+}
+
+.response-header {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+}
+
+.response-content {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.legal-references {
+    background-color: var(--main-bg);
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.legal-references h4 {
+    margin-bottom: 12px;
+    color: var(--text-primary);
+}
+
+.legal-references ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.legal-references li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.legal-references li:last-child {
+    border-bottom: none;
+}
+
+.disclaimer {
+    background-color: rgba(239, 68, 68, 0.05);
+    padding: 16px;
+    border-radius: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.disclaimer svg {
+    color: var(--danger-red);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    gap: 16px;
+}

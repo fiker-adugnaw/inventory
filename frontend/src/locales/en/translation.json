@@ -1,0 +1,49 @@
+{
+    "common": {
+        "save": "Save",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "delete": "Delete",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "success": "Success",
+        "actions": "Actions"
+    },
+    "dashboard": {
+        "welcome": "Welcome back, {{name}}",
+        "status": "Account Status",
+        "neural_link": "Neural Link Active",
+        "pending_approval": "Pending Admin Approval",
+        "active": "Active",
+        "rejected": "Access Denied"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "appointments": "Schedules",
+        "vault": "Neural Vault",
+        "messages": "Comm Link",
+        "directory": "Legal Finder",
+        "admin": "Command Center",
+        "logout": "Disconnect"
+    },
+    "legal": {
+        "pro_bono": "Pro-Bono Representation",
+        "volunteer": "Legal Advisory",
+        "specialization": "Specialization",
+        "experience": "Experience",
+        "disclaimer": "This is general legal information and does not constitute formal legal advice."
+    },
+    "messaging": {
+        "hub": "Communication Hub",
+        "placeholder": "Type encrypted message...",
+        "typing": "Agent is transmitting data...",
+        "no_chat": "Select a contact to initialize secure link"
+    },
+    "booking": {
+        "title": "Secure Booking Matrix",
+        "select_slot": "Select Consultation Window",
+        "confirm_request": "Transmit Request",
+        "payment_required": "Premium Consultation Fee Required"
+    }
+}
